@@ -4,7 +4,7 @@ OneMux 做的一套 Codex 桌面主题，附带一个可以放在聊天窗口旁
 
 ![暖纸白桌面配色示意，右侧为原生面板的示例数据](docs/desktop-light.png)
 
-[下载 macOS 安装包](https://github.com/rowanlcky-source/tideglass-for-codex/releases/latest/download/Tideglass-0.1.0-macOS.dmg) · [查看深色预览](docs/desktop-dark.png) · [OneMux 官网](https://onemux.net)
+[下载 macOS 安装包](https://github.com/rowanlcky-source/tideglass-for-codex/releases/latest/download/Tideglass-0.1.0-macOS.dmg) · [在线切换深浅配色](https://rowanlcky-source.github.io/tideglass-for-codex/) · [OneMux 官网](https://onemux.net)
 
 ## 安装与还原
 
